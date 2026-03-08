@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    int num, sum = 0, temp, digit;
+
+    cout << "Enter number: ";
+    cin >> num;
+
+    temp = num;
+
+    while(temp > 0) {
+        digit = temp % 10;
+        sum += digit * digit * digit;
+        temp = temp / 10;
+    }
+
+    if(num == sum)
+        cout << "Armstrong Number";
+    else
+        cout << "Not Armstrong Number";
+
+    return 0;
+}
